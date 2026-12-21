@@ -2,7 +2,7 @@
 == Jintang Li's  Homepage
 
 ~~~
-{}{img_left}{pic/bio.jpg}{alt text}{200}{260}{https://edisonleeeee.github.io/}
+{}{img_left}{pic/bio-me.jpg}{alt text}{170}{260}{https://edisonleeeee.github.io/}
 Jintang Li (李金膛 in Chinese) \n
 Assistant Professor \n
 
@@ -90,7 +90,7 @@ Please find my full list of publications in the following [publications.html Lin
   \[[https://openreview.net/pdf?id=gPmuNR8nOW pdf]\]
   \[[https://huggingface.co/datasets/ImmunoGraph-Bench/ImmunoGraphBench2027 dataset]\]
 . *Falsifiable Saturation: A Framework for Forecastability Assessment under Finite Data* \n
-  Binli Luo, *Jintang Li*, Xu Kele, Ning Gui, Xianhan Tan. \n
+  Binli Luo\#, *Jintang Li*\#, Xu Kele, Ning Gui, Xianhan Tan. \n
   In Proceedings of the 41st AAAI Conference on Artificial Intelligence (*AAAI 2027*). \n
   \[[https://openreview.net/pdf?id=wZfM9CyUuA pdf]\]  
 . *SGNNBench: A Holistic Evaluation of Spiking Graph Neural Networks on Large-scale Graphs* \n
