@@ -33,7 +33,11 @@ I am always recruiting undergraduate/master students. Please contact me with you
 
 == Recent news
 
-- August 14, 2026: I was nominated for the Best Reviewer Award for the [https://kdd2026.kdd.org/kdd-best-reviewers/\#db KDD 2026 D&B Track].
+- December 18, 2026: Three papers accepted by ICLR 2027.
+- December 16, 2026: I will be co-organizing the Workshop on Unified Modeling for Multimodal Recommendation: From Representation Learning to Foundation and Agentic Systems at *IEEE ICME 2027*. Stay tuned for the call for papers!
+- December 1, 2026: One paper accepted by AAAI 2027.
+- September 25, 2026: One paper accepted by NeurIPS 2026.
+- August 14, 2026: I was nominated for the [https://kdd2026.kdd.org/kdd-best-reviewers/\#db Best Reviewer Award] for the KDD 2026 D&B Track.
 - July 16, 2026: Our team has won 2nd place in the Academic Track and 3rd place in the Industry Track of the Tencent Advertising Algorithm Competition (TAAC 2026).
 - May 17, 2026: Two papers have been accepted by KDD 2026, see you in Jeju!
 - May, 2026: I was invited to serve as a reviewer for CIKM 2026, ICML-GLM Workshop, ACM MM 2026, NeurIPS 2026.
@@ -79,6 +83,21 @@ Note: \* for corresponding author, \# for equal contribution. \n
 Please find my full list of publications in the following [publications.html Link].
 
 === Conferences and Journals
+
+. *ImmunoGraphBench: A Large-Scale Context Graph Benchmark for Biomedical Graph Reasoning* \n
+  Xiaohe Wang, Binli Luo, Yunqian Zou, Yang Liu, Hong Cheng, *Jintang Li*\*, Tong Xu, Hui Li. \n
+  In Proceedings of the 15th International Conference on Learning Representations (*ICLR 2027*). \n
+  \[[https://openreview.net/pdf?id=gPmuNR8nOW pdf]\]
+  \[[https://huggingface.co/datasets/ImmunoGraph-Bench/ImmunoGraphBench2027 dataset]\]
+. *Falsifiable Saturation: A Framework for Forecastability Assessment under Finite Data* \n
+  Binli Luo, *Jintang Li*, Xu Kele, Ning Gui, Xianhan Tan. \n
+  In Proceedings of the 41st AAAI Conference on Artificial Intelligence (*AAAI 2027*). \n
+  \[[https://openreview.net/pdf?id=wZfM9CyUuA pdf]\]  
+. *SGNNBench: A Holistic Evaluation of Spiking Graph Neural Networks on Large-scale Graphs* \n
+  Huizhe Zhang, *Jintang Li*, Yuchang Zhu, Huazhen Zhong, Liang Chen\*. \n
+  In Proceedings of the Fortieth Annual Conference on Neural Information Processing (*NeurIPS 2026*). \n
+  \[[https://neurips.cc/virtual/2026/loc/sydney/poster/139238 pdf]\]
+  \[[https://github.com/Zhhuizhe/SGNNBench code]\]  
 . *Revisiting Graph Autoencoders as Implicit Contrastive Learners* \n
   *Jintang Li*, Ruofan Wu, Yuchang Zhu, Huizhe Zhang, Zulun Zhu, Liang Chen. \n
   In Proceedings of the 32th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (*KDD 2026*). \n

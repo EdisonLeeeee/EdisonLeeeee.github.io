@@ -3,6 +3,29 @@
 Note: \* for corresponding author, \# for equal contribution.
 
 === Conferences and Journals
+
+. *ImmunoGraphBench: A Large-Scale Context Graph Benchmark for Biomedical Graph Reasoning* \n
+  Xiaohe Wang, Binli Luo, Yunqian Zou, Yang Liu, Hong Cheng, *Jintang Li*\*, Tong Xu, Hui Li. \n
+  In Proceedings of the 15th International Conference on Learning Representations (*ICLR 2027*). \n
+  \[[https://openreview.net/pdf?id=gPmuNR8nOW pdf]\]
+  \[[https://huggingface.co/datasets/ImmunoGraph-Bench/ImmunoGraphBench2027 dataset]\]
+. *Do Time Series Foundation Models Use Imputed Values?* \n
+  Binli Luo, Shiyuan Teng, *Jintang Li*, Xianhan Tan, Ning Gui, Song Yu, Zhifang Liao. \n
+  In Proceedings of the 15th International Conference on Learning Representations (*ICLR 2027*). \n
+  \[[https://openreview.net/pdf?id=WEW6mb7UVd pdf]\]
+. *Time-series Instruction Following: An Endogenous Control Language* \n
+  Binli Luo, Xianhan Tan, Han Zhou, *Jintang Li*, Jun Tan, Ning Gui. \n
+  In Proceedings of the 15th International Conference on Learning Representations (*ICLR 2027*). \n
+  \[[https://openreview.net/pdf?id=hItPV7ccOB pdf]\]
+. *Falsifiable Saturation: A Framework for Forecastability Assessment under Finite Data* \n
+  Binli Luo, *Jintang Li*, Xu Kele, Ning Gui, Xianhan Tan. \n
+  In Proceedings of the 41st AAAI Conference on Artificial Intelligence (*AAAI 2027*). \n
+  \[[https://openreview.net/pdf?id=wZfM9CyUuA pdf]\]  
+. *SGNNBench: A Holistic Evaluation of Spiking Graph Neural Networks on Large-scale Graphs* \n
+  Huizhe Zhang, *Jintang Li*, Yuchang Zhu, Huazhen Zhong, Liang Chen\*. \n
+  In Proceedings of the Fortieth Annual Conference on Neural Information Processing (*NeurIPS 2026*). \n
+  \[[https://neurips.cc/virtual/2026/loc/sydney/poster/139238 pdf]\]
+  \[[https://github.com/Zhhuizhe/SGNNBench code]\]  
 . *Revisiting Graph Autoencoders as Implicit Contrastive Learners* \n
   *Jintang Li*, Ruofan Wu, Yuchang Zhu, Huizhe Zhang, Zulun Zhu, Liang Chen. \n
   In Proceedings of the 32th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (*KDD 2026*). \n
